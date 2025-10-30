@@ -2,15 +2,20 @@ import { useState } from 'react'
 import reactLogo from './assets/react.svg'
 import viteLogo from '/vite.svg'
 import './App.css'
-import Form from './components/Form'
+import Statuse_of_screen from './components/Statuse_of_screen'
+import Input from './components/Input'
+import PasswordStrengthIndicator from './components/PasswordStrengthIndicator '
 
 
 function App() {
 
   return (
-    <>
-      <Form/>
-    </>
+     <>
+         {/* <Statuse_of_screen></Statuse_of_screen>; */}
+     {/* <Input></Input> */}
+     <PasswordStrengthIndicator></PasswordStrengthIndicator>
+     </>
   )
 }
-export default App
+
+export default App;
