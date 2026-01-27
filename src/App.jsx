@@ -2,15 +2,16 @@ import { useState } from 'react'
 import reactLogo from './assets/react.svg'
 import viteLogo from '/vite.svg'
 import './App.css'
-import Form from './components/Form'
-
+import MouseTracker from './components/MouseTracker'
 
 function App() {
 
   return (
     <>
-      <Form/>
+     
+     <MouseTracker/>
     </>
   )
 }
+
 export default App
