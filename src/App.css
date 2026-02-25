@@ -4,7 +4,12 @@
   padding: 2rem;
   text-align: center;
 }
-
+.country-img {
+  width: 300px;   /* רוחב הרצוי */
+  height: auto;   /* שומר על יחס הממדים */
+  object-fit: cover; /* מתאים למידות הקטנה */
+  border-radius: 8px; /* אופציונלי – עיגול פינות */
+}
 .logo {
   height: 6em;
   padding: 1.5em;
