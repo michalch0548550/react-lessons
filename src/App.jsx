@@ -1,15 +1,18 @@
-import { useState } from 'react'
 import reactLogo from './assets/react.svg'
 import viteLogo from '/vite.svg'
-import './App.css'
-import Form from './components/Form'
-
+import { Provider } from 'react-redux'
+import {store} from './states/store'
+import { Message } from './components/Message'
+import { Input } from './components/Input'
 
 function App() {
 
   return (
     <>
-      <Form/>
+     <Provider store={store}> 
+         <Message/>
+         <Input/>
+     </Provider>
     </>
   )
 }
