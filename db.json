@@ -1,0 +1,14 @@
+{
+  "tasks": [
+    {
+      "id": "5",
+      "title": "node"
+    },
+    {
+      "id": "5",
+      "title": "aws",
+      "completed": "false"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
